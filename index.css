@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-items: center;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 100vh;
+    background-color: salmon;
+}
+h1{
+    margin: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+}
+.buttonContainer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+#saveEl{
+    max-width: 300px;
+    overflow: scroll;
+    &::-webkit-scrollbar{
+        display: none;
+    }
+    max-height: 150px;
+}
+
+#increaseBTn{
+    margin-bottom: 5px; 
+    padding: 5px 5px; 
+    background-color: crimson; 
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#saveBtn{
+    margin-bottom: 60px; 
+    padding: 5px 5px; 
+    background-color: rgb(45, 140, 196); 
+    border: none; 
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#increaseBTn:hover{
+    background-color: red;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2)     ;
+}  
+
+#saveBtn:hover{
+    background-color: rgb(24, 110, 166);
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 600px){
+    #saveEl{
+        max-width: 200px;
+    }
+
+    #saveBtn{
+        margin-bottom: 30px; 
+    }
+
+    #saveBtn{
+        margin-bottom: 30px; 
+    }
+}
